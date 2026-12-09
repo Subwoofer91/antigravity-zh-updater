@@ -1,0 +1,11 @@
+# Local runtime mirror & caches (auto-generated on first run)
+repo/
+cache/
+logs/
+state.json
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
+*.stage
